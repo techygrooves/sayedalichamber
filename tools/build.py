@@ -173,7 +173,7 @@ PRACTICE = [
     ("Public Interest Litigation", "PILs on matters of public concern, governance and the rights of those unable to approach the court themselves."),
     ("Cyber Law", "Online fraud, identity theft, defamation, data misuse and offences under the Information Technology Act, 2000."),
     ("Matrimonial &amp; Family", "Divorce, maintenance, custody, domestic violence and mediation in matrimonial disputes."),
-    ("Civil Litigation", "Suits for property, possession, injunction, recovery and specific performance, and allied civil proceedings."),
+    ("Civil &amp; Property Law", "Title, partition, possession and tenancy disputes, injunctions, recovery and specific performance suits."),
     ("RERA Matters", "Complaints before U.P. RERA for delayed possession, refund with interest and other allottee grievances."),
     ("Service Matters", "Appointments, promotions, seniority, disciplinary proceedings, pension and retirement benefits."),
     ("NGT &amp; Environment", "Applications and appeals before the National Green Tribunal on pollution and environmental compliance."),
@@ -183,8 +183,9 @@ TEAM = [
     # (slug, initials, name, rank, focus tags)
     ("fazal-haider-zaidi", "FZ", "Fazal Haider Zaidi", "02", ["Civil Law"]),
     ("mohd-faheem", "MF", "Mohd Faheem", "03", ["Criminal Law"]),
-    ("al-shifa", "AS", "Al Shifa", "04", ["Family Law"]),
-    ("arbiya-khan", "AK", "Arbiya Khan", "05", ["Family Law"]),
+    ("mohd-dilshad-khan", "DK", "Mohd Dilshad Khan", "04", ["Property Law"]),
+    ("al-shifa", "AS", "Al Shifa", "05", ["Family Law"]),
+    ("arbiya-khan", "AK", "Arbiya Khan", "06", ["Family Law"]),
 ]
 
 POSTS = [
@@ -270,20 +271,48 @@ def build_home():
         <a class="btn btn--ghost" href="#practice">Our Practice</a>
       </div>
     </div>
-    <aside class="hero__card">
-      <h3>At a glance</h3>
-      <ul>
-        <li>Principal Advocate <strong>Sayyed Ali Hashmi</strong></li>
-        <li>Courts <strong>Allahabad High Court<br>&amp; Lucknow Bench</strong></li>
-        <li>Enrolment <strong>Bar Council of U.P.</strong></li>
-        <li>Chamber <strong>Opp. Shia P.G. College</strong></li>
-      </ul>
-    </aside>
+    <div class="hero__art" aria-hidden="true">
+      <svg viewBox="0 0 400 400" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <defs>
+          <linearGradient id="g-gold" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#e3cb9d"/><stop offset="1" stop-color="#a9834b"/>
+          </linearGradient>
+          <linearGradient id="g-fill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#b8945a" stop-opacity="0.22"/><stop offset="1" stop-color="#b8945a" stop-opacity="0.04"/>
+          </linearGradient>
+        </defs>
+        <circle cx="200" cy="200" r="182" stroke="#b8945a" stroke-opacity="0.18"/>
+        <circle cx="200" cy="200" r="166" stroke="#b8945a" stroke-opacity="0.10" stroke-dasharray="2 7"/>
+        <!-- sound block -->
+        <g stroke="url(#g-gold)" stroke-width="2">
+          <path d="M92 300 v22 a108 22 0 0 0 216 0 v-22" fill="url(#g-fill)"/>
+          <ellipse cx="200" cy="300" rx="108" ry="22" fill="#13233a"/>
+          <ellipse cx="200" cy="300" rx="84" ry="14" stroke-opacity="0.45"/>
+        </g>
+        <!-- gavel -->
+        <g transform="rotate(-32 200 190)" stroke="url(#g-gold)" stroke-width="2">
+          <rect x="192" y="196" width="16" height="150" rx="8" fill="url(#g-fill)"/>
+          <circle cx="200" cy="352" r="11" fill="#13233a"/>
+          <rect x="198" y="210" width="4" height="120" rx="2" stroke-opacity="0.35"/>
+          <rect x="118" y="146" width="164" height="56" rx="10" fill="#13233a"/>
+          <rect x="100" y="136" width="26" height="76" rx="7" fill="url(#g-fill)"/>
+          <rect x="274" y="136" width="26" height="76" rx="7" fill="url(#g-fill)"/>
+          <line x1="150" y1="148" x2="150" y2="200" stroke-opacity="0.5"/>
+          <line x1="250" y1="148" x2="250" y2="200" stroke-opacity="0.5"/>
+          <rect x="184" y="190" width="32" height="12" rx="4" fill="#13233a"/>
+        </g>
+        <!-- strike lines -->
+        <g stroke="#d6bb8a" stroke-width="2" stroke-opacity="0.55">
+          <line x1="70" y1="262" x2="52" y2="252"/><line x1="76" y1="244" x2="62" y2="228"/>
+          <line x1="330" y1="262" x2="348" y2="252"/><line x1="324" y1="244" x2="338" y2="228"/>
+        </g>
+      </svg>
+    </div>
   </div>
   <div class="stats">
     <div class="container">
       <div class="stat"><div class="stat__num">5+</div><div class="stat__label">Years of practice</div></div>
-      <div class="stat"><div class="stat__num">5</div><div class="stat__label">Advocates</div></div>
+      <div class="stat"><div class="stat__num">6</div><div class="stat__label">Advocates</div></div>
       <div class="stat"><div class="stat__num">12</div><div class="stat__label">Practice areas</div></div>
       <div class="stat"><div class="stat__num">2</div><div class="stat__label">High Court benches</div></div>
     </div>
@@ -362,7 +391,7 @@ def build_home():
     <div class="section-head reveal">
       <span class="eyebrow">Our Advocates</span>
       <h2>The team behind every brief.</h2>
-      <p>Working under the guidance of the Principal Advocate, the chamber's associates bring focused experience in civil, criminal and family law.</p>
+      <p>Working under the guidance of the Principal Advocate, the chamber's associates bring focused experience in civil, property, criminal and family law.</p>
     </div>
     <div class="team-grid">{team_html}
     </div>
@@ -428,7 +457,7 @@ def build_home():
           <label for="f-matter">Nature of matter</label>
           <select id="f-matter" name="matter">
             <option>Criminal</option><option>Banking</option><option>Writ / Constitutional</option>
-            <option>Cyber</option><option>Matrimonial / Family</option><option>Civil</option>
+            <option>Cyber</option><option>Matrimonial / Family</option><option>Civil</option><option>Property</option>
             <option>RERA</option><option>Service</option><option>NGT / Environment</option><option>Other</option>
           </select>
         </div>
