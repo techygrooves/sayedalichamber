@@ -23,6 +23,7 @@ Each advocate shows a monogram placeholder until a photo is added. Save a portra
 | Sayyed Ali Hashmi | `assets/img/team/sayyed-ali-hashmi.jpg` |
 | Fazal Haider Zaidi | `assets/img/team/fazal-haider-zaidi.jpg` |
 | Mohd Faheem | `assets/img/team/mohd-faheem.jpg` |
+| Mohd Dilshad Khan | `assets/img/team/mohd-dilshad-khan.jpg` |
 | Al Shifa | `assets/img/team/al-shifa.jpg` |
 | Arbiya Khan | `assets/img/team/arbiya-khan.jpg` |
 
