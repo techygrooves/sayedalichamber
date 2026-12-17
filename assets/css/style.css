@@ -549,6 +549,7 @@ h1, h2, h3, h4 {
 .author .portrait { width: 64px; flex: 0 0 64px; aspect-ratio: 1; }
 .author .portrait::before { font-size: 22px; }
 .author .portrait::after { display: none; }
+.author .portrait img { object-position: center 15%; }
 .author strong { display: block; font-family: var(--serif); font-size: 19px; color: var(--ink); }
 .author span { font-size: 13px; color: var(--muted); }
 
